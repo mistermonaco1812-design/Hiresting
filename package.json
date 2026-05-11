@@ -1,0 +1,24 @@
+{
+  "name": "hiresting",
+  "version": "1.0.0",
+  "description": "Amsterdam Student Jobs - Find a job near your campus",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000 || python -m SimpleHTTPServer 8000",
+    "build": "echo 'Static site - no build required'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mistermonaco1812-design/Hiresting"
+  },
+  "keywords": [
+    "jobs",
+    "amsterdam",
+    "students"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.1.0"
+  }
+}
